@@ -20,7 +20,7 @@ app.get("/check", async (req, res) => {
         }
 
         const response = await axios.get(
-            `https://api.rotector.com/v1/lookup/roblox/user/${id}`,
+            `https://rotector.com/v1/lookup/roblox/user/${id}`,
             {
                 timeout: 10000
             }
